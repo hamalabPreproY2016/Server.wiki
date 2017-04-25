@@ -9,14 +9,14 @@ Welcome to the Server wiki!
 必ずバックグラウンド実行を終了してからテスト実行してね**
 ## テスト実行
 `python server.py`  
-だけでいいよ。
-終了するときは `Ctrl+C`ね
+だけでいいよ。  
+終了するときは `Ctrl+C`ね  
 ## バックグラウンド実行
 実行  
-`sh server-up.sh`
-抜ける
-`Ctrl+D + A`
-入る
+`sh server-up.sh`  
+抜ける  
+`Ctrl+D + A`  
+入る  
 `screen -r prepro`
 終了
 入った状態で

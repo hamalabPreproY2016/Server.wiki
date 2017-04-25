@@ -1,8 +1,8 @@
 Welcome to the Server wiki!
 
 # サーバの立ち上げかた
-まずはvirtualenvを使う必要があるの下のコマンドを実行してね。
-`workon preproY` 
+まずはvirtualenvを使う必要があるの下のコマンドを実行してね。  
+`workon preproY`  
 サーバ本体のディレクトリまで移動するよ  
 `cd preproY/Server/server`  
 ** 実行方法は2種類あるよ本番運用の時はバックグラウンド実行にしてね 
